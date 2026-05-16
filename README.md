@@ -1,11 +1,15 @@
 # Habit Tracker
 
-Proyecto de pre-clase para la Sesión 2.
+Aplicacion web para registrar habitos, check-ins y progreso personal.
 
-Este repositorio contiene la especificación inicial del producto Habit Tracker en el archivo `spec.md`.
+## Stack
 
-## Entregable
+- Next.js 15 con App Router
+- Supabase para Postgres y Auth
+- Vercel para deploy
+- TypeScript estricto
+- Tailwind CSS
 
-- Repo público en GitHub.
-- Archivo `spec.md` commiteado.
-- Spec lista para revisión y crítica en clase.
+## Estado actual
+
+Documentacion en construccion.
